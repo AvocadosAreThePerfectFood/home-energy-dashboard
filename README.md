@@ -2,7 +2,7 @@
 
 An open-source dashboard for a home solar-and-battery system. It shows how much energy the panels produce, how much the house uses, how much comes from or goes to the grid, and how the battery behaves through the day.
 
-**[Live demo](https://avocadosaretheperfectfood.github.io/home-energy-dashboard/)**, which shows invented data for a fictional home.
+**[Live demo](https://avocadosaretheperfectfood.github.io/home-energy-dashboard/)**, which shows invented data for a fictional home, as of 12/31/26.
 
 > The demo uses generated sample data only. No real household data is, or will be, published in this repository.
 

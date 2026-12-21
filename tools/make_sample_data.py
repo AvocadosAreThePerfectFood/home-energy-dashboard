@@ -14,9 +14,9 @@ random.seed(2024)  # fixed, so everyone gets the same sample
 
 OUT = Path("docs/site-data/data.js")
 DAYS = 365
-END_DAY = date(2024, 12, 31)
+END_DAY = date(2026, 12, 31)
 START_DAY = END_DAY - timedelta(days=DAYS - 1)
-OFFLINE = (date(2024, 3, 10), date(2024, 3, 17))  # an invented 8-day outage
+OFFLINE = (date(2026, 3, 10), date(2026, 3, 17))  # an invented 8-day outage
 WARM_MONTHS = (6, 7, 8, 9)
 
 ARRAY_KW = 6.5
